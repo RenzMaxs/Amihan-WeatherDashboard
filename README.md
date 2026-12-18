@@ -1,5 +1,7 @@
 # Amihan · Philippine weather
 
+[Live dashboard](https://renzmaxs.github.io/Amihan-WeatherDashboard/) · [Feed status](https://renzmaxs.github.io/Amihan-WeatherDashboard/health.html) · [Hourly deployments](https://github.com/RenzMaxs/Amihan-WeatherDashboard/actions/workflows/weather.yml)
+
 Amihan opens in Manila. Search 95 places by city, municipality or province, or select a label on the map. The city name identifies the point sampled. Coverage includes a point for each of the 82 provinces and Metro Manila. Province searches do not estimate province-wide averages.
 
 **This is an unofficial forecasting project. Follow [PAGASA](https://www.pagasa.dost.gov.ph/) and local authorities for official warnings.** The landscape is an illustration of Mayon. Weather symbols and figures come from the data pipeline.
